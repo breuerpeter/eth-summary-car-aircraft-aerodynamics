@@ -1,0 +1,80 @@
+\section*{Misc}
+
+\subsection*{Numbers}
+
+\begin{BOX}{Reynolds Number}
+\begin{align*}
+    Re &= \frac{\rho VL}{\eta} = \frac{VL}{\nu}\\
+    Re_{\text{crit}} &= 5\cdot 10^5\quad \text{(smooth flat plate)}
+\end{align*}
+\end{BOX}
+
+\begin{tabularx}{\columnwidth}{lclclc}
+    $L$ & $\unit{m}$ & characteristic length\\
+    $\eta$ & $\unit{Pa.s}$ & dynamic viscosity of fluid\\
+    $\nu$ & $\unit{m^2.s^{-1}}$ & kinematic viscosity of fluid\\
+    $Re_{\text{crit}}$ & - & critical Reynolds number
+\end{tabularx}
+
+\begin{BOX}{Mach Number}
+\begin{align*}
+    Ma = \frac{V}{a}
+\end{align*}
+\end{BOX}
+
+\subsection*{Fluiddynamics}
+
+\begin{BOX}{Compressibility}
+\begin{align*}
+    \Delta p = -E\cdot\frac{\Delta V^\prime}{V^\prime} \longrightarrow E\frac{\Delta\rho}{\rho}\ \text{(ideal gas)}
+\end{align*}
+\end{BOX}
+
+\begin{tabularx}{\columnwidth}{lclclc}
+    $E$ & $\unit{\pascal}$ & bulk elastic modulus\\
+    $p$ & $\unit{\pascal}$ & pressure of fluid\\
+    $V^\prime$ & $\unit{m^3}$ & volume of fluid\\
+    $\rho$ & $\unit{kg.m^{-3}}$ & density of fluid\\
+\end{tabularx}
+
+\begin{BOX}{Dynamic Pressure}
+\begin{align*}
+    q = \frac{1}{2}\rho V^2
+\end{align*}
+\end{BOX}
+
+\begin{tabularx}{\columnwidth}{lclclc}
+    $V$ & $\unit{m.s^{-1}}$ & speed of fluid
+\end{tabularx}
+
+$\implies \frac{\Delta\rho}{\rho}\approx\frac{q}{E}$
+
+\begin{BOX}{Speed of Sound}
+\begin{align*}
+    a^2 = \frac{E}{\rho} = \sqrt{\gamma RT}
+\end{align*}
+\end{BOX}
+
+\begin{tabularx}{\columnwidth}{lclclc}
+    $\gamma = 1.405$ & - & $c_p/c_v$\\
+    $R = 287.3$ & $\unit{J.K^{-1}.kg^{-1}}$ & specific gas constant
+\end{tabularx}
+
+$\implies\frac{\Delta\rho}{\rho}\approx\frac{1}{2}M^2$
+
+\begin{BOX}{Bernoulli's Principle}
+\begin{align*}
+    p_1+\frac{1}{2}\rho V_1^2+\rho gh_1 = p_2+\frac{1}{2}\rho V_2^2+\rho gh_2
+\end{align*}
+\end{BOX}
+
+\subsection*{Useful}
+
+\begin{BOX}{Distance b/w velocity interval}
+\begin{align*}
+    \Delta s_i &= (V_1-V_0)\left(\frac{V_1+V_2}{2}\right)\frac{1}{\frac{dV}{dt}}\\
+    \Delta t_i &= \frac{\Delta s_i}{V_i}\\
+    s(V_i) &= \sum_{k=0}^i \Delta s_i\\
+    t(V_i) &= \sum_{k=0}^i \Delta t_i
+\end{align*}
+\end{BOX}

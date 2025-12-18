@@ -1,0 +1,336 @@
+\section{Aircrafts}
+
+\subsection*{Performance Figures}
+
+\begin{BOX}{Fuel Efficiency}
+\begin{align*}
+    \frac{\text{SFC}}{M}\cdot\frac{mg}{L/D}
+\end{align*}
+\end{BOX}
+
+\begin{tabularx}{\columnwidth}{lclclc}
+    SFC & $\unit{L.(kg.h)^{-1}}$ & specific fuel consumption\\
+    $M$ & - & Mach number\\
+    $m$ & $\unit{kg}$ & mass\\
+    $g$ & $\unit{m.s^{-2}}$ & $9.80665\ \unit{m.s^{-2}}$\\
+    $L/D$ & - & lift to drag ratio\\
+\end{tabularx}
+
+\begin{BOX}{Glide Ratio}
+\begin{align*}
+    \frac{\text{horiz. dist.}}{\text{alt. change}} = \frac{\text{horiz. speed}}{\text{sink rate}} = \frac{\text{lift}}{\text{drag}} = \frac{c_L}{c_D}
+\end{align*}
+\end{BOX}
+
+\begin{tabularx}{\columnwidth}{lclclc}
+    $c_L$ & - & lift coefficient (aircraft)\\
+    $c_D$ & - & drag coefficient (aircraft)
+\end{tabularx}
+
+\begin{BOX}{Sink Rate}
+\begin{align*}
+    \frac{dh}{dt} = \frac{\text{lift}^3}{\text{drag}^2} = \frac{c_L^3}{c_D^2}
+\end{align*}
+\end{BOX}
+
+\begin{tabularx}{\columnwidth}{lclclc}
+    $h$ & $\unit{m}$ & altitude\\
+\end{tabularx}
+
+\subsection*{Stationary Flight}
+
+\begin{BOX}{Level Flight}
+\begin{align*}
+    -D+T\cos\alpha = 0\\
+    mg-L-T\sin\alpha = 0\\
+    \tan\gamma = \frac{T\cos\alpha -D}{T\sin\alpha +L}
+\end{align*}
+\end{BOX}
+
+\begin{tabularx}{\columnwidth}{lclclc}
+    $D$ & $\unit{N}$ & drag force\\
+    $T$ & $\unit{N}$ & thrust force\\
+    $\alpha$ & $\unit{rad}$ & angle of attack\\
+    $\gamma$ & $\unit{rad}$ & flight path angle
+\end{tabularx}
+
+\begin{BOX}{Level Climb}
+\begin{align*}
+    -D+\cos\alpha -mg\sin\gamma &= 0\\
+    -L-T\sin\alpha +mg\cos\gamma &= 0\\
+    \frac{d\gamma}{dt}>1\\
+    n = \frac{L}{mg}
+\end{align*}
+\end{BOX}
+
+\begin{tabularx}{\columnwidth}{lclclc}
+    $\frac{d\gamma}{dt}$ & $\unit{rad.s^{-1}}$ & pull up rate\\
+    $n$ & - & load factor
+\end{tabularx}
+
+\begin{BOX}{Gliding}
+\begin{align*}
+    T&\equiv 0\\
+    \tan\gamma &= -\frac{D}{L} = -\frac{c_D}{c_L} = -\frac{1}{c_L/c_D}
+\end{align*}
+\end{BOX}
+
+\begin{tabularx}{\columnwidth}{lclclc}
+    $\gamma$ & $\unit{rad}$ & glide angle
+\end{tabularx}
+
+\subsection*{Airfoils}
+
+\begin{BOX}{Lift}
+\begin{align*}
+    L^\prime = c_l\frac{1}{2}\rho V^2c
+\end{align*}
+\end{BOX}
+
+\begin{tabularx}{\columnwidth}{lclclc}
+    $L^\prime$ & $\unit{N.m^{-1}}$ & lift force per unit span\\
+    $c_l$ & - & lift coefficient (airfoil)\\
+    $c$ & $\unit{m}$ & chord length
+\end{tabularx}
+
+\begin{BOX}{Lift Polar}
+\begin{align*}
+    c_l &= 2\pi\alpha\quad \text{(symmetric)}\\
+    c_l &= 2\pi\left(\alpha + 2\frac{z}{c}\right)\quad \text{(cambered)}\\
+    \frac{dc_l}{d\alpha} &= 2\pi\quad \text{(ideal, thin airfoil theory)}\\
+\end{align*}
+\end{BOX}
+
+\begin{tabularx}{\columnwidth}{lclclc}
+    $z/c$ & $\unit{m}$ & max camber\\
+    $\frac{dc_l}{d\alpha}$ & $\unit{rad^{-1}}$ & lift slope
+\end{tabularx}
+
+\begin{BOX}{Pitching Moment}
+\begin{align*}
+    c_m &= -\pi\left(\frac{\alpha}{2}+\frac{7}{4}\frac{z}{c}\right)\\
+    c_{m_{x=\frac{c}{4}}} &= -\pi\frac{3}{4}\frac{z}{c}\quad \text{(neutral point)}
+\end{align*}
+\end{BOX}
+
+\begin{tabularx}{\columnwidth}{lclclc}
+    $c_m$ & - & pitching moment coefficient
+\end{tabularx}
+
+\subsection*{Wings}
+
+\begin{BOX}{Characteristics}
+\begin{align*}
+    S_{\text{ref}} &= \frac{c_0+c_t}{2}b\\
+    AR &= \frac{b^2}{S_{\text{ref}}}\\
+    TR &= \frac{c_t}{c_0}\\
+    c_m &= \frac{S_{\text{ref}}}{b} = \frac{c_0+c_t}{2}\\
+    MAC &= \frac{2}{3}\frac{c_0^2+c_0c_t+c_t^2}{c_0+c_t}\\
+    x_{\text{NP}} &= \frac{c_0}{4}+\frac{c_0b}{6(c_0+c_t)}\left(1+\frac{2c_t}{c_0}\right)\tan\phi_{25}
+\end{align*}
+\end{BOX}
+
+\begin{tabularx}{\columnwidth}{lclclc}
+    $S_{\text{ref}}$ & $\unit{m^2}$ & reference area\\
+    $c_0$ & $\unit{m}$ & root chord\\
+    $c_t$ & $\unit{m}$ & tip chord\\
+    $b$ & $\unit{m}$ & wing span\\
+    $AR$ & - & aspect ratio\\
+    $TR$ & - & taper ratio\\
+    $c_m$ & $\unit{m}$ & mean chord\\
+    $MAC$ & $\unit{m}$ & mean aerodyn. chord\\
+    $x_{\text{NP}}$ & $\unit{m}$ & neutral point\\
+    $\phi_{25}$ & $\unit{rad}$ & 1/4 chord sweep
+\end{tabularx}
+
+\begin{BOX}{Drag Polar}
+\begin{align*}
+    c_D &= c_{D_0}+c_{D_i}\\
+    c_{D_0} &= f(Ma, Re)\\
+    c_{D_i} &\approx kc_L^2\\
+    k &= \frac{1}{\pi ARe}\\
+\end{align*}
+\end{BOX}
+
+\begin{tabularx}{\columnwidth}{lclclc}
+    $c_{D_0}$ & - & parasitic/profile drag coefficient (wing)\\
+    $c_{D_i}$ & - & induced drag coefficient (wing)\\
+    $Re$ & - & Reynold's number\\
+    $k$ & - & $k$-factor\\
+    $e$ & - & Oswald factor ($\leq 1$)
+\end{tabularx}
+
+\begin{BOX}{Parasitic Drag}
+\begin{align*}
+    D_0 &= D_f+D_p\\
+    c_f &= \frac{D_f}{\frac{1}{2}\rho V^2S_{\text{wet}}}\quad \text{(flat plate)}\\
+    c_f &= 1.328\frac{1}{\sqrt{Re}}\quad \text{(laminar, flat plate)}\\
+    c_f &= 0.455\frac{1}{\log_{10}(Re)^{2.58}}\quad \text{(turbulent, flat plate)}
+\end{align*}
+\end{BOX}
+
+\begin{tabularx}{\columnwidth}{lclclc}
+    $D_0$ & $\unit{N}$ & parasitic/profile/zero-lift drag\\
+    $D_f$ & $\unit{N}$ & skin friction drag\\
+    $D_p$ & $\unit{N}$ & form/pressure drag\\
+    $c_f$ & - & skin friction coefficient\\
+    $S_{\text{wet}}$ & $\unit{m^2}$ & wetted area
+\end{tabularx}
+
+\begin{BOX}{Drag}
+\begin{align*}
+    D &= D_0+D_i = \frac{1}{2}\rho V^2 S_{\text{ref}}(c_{D_0}+c_{D_i})
+\end{align*}
+\end{BOX}
+
+\begin{tabularx}{\columnwidth}{lclclc}
+    $D_i$ & $\unit{N}$ & lift-induced drag
+\end{tabularx}
+
+\begin{BOX}{Pitching Moment}
+\begin{align*}
+    M_W = c_M\frac{1}{2}\rho V^2S_{\text{ref}}l_{\text{ref}}
+\end{align*}
+\end{BOX}
+
+\begin{tabularx}{\columnwidth}{lclclc}
+    $c_M$ & - & pitching moment coefficient (wing)\\
+    $l_{\text{ref}}$ & $\unit{m}$ & reference length (MAC)
+\end{tabularx}
+
+\begin{BOX}{Elliptical Wing}
+\begin{align*}
+    \Gamma(y) &= \Gamma_0\sqrt{1-\left(\frac{2y}{b}\right)^2}\\
+    \alpha_i &= \frac{\Gamma_0}{2bV} = \frac{c_L}{\pi AR} = \text{const.}\\
+    \frac{dc_L}{d\alpha} &= c_{l_\alpha}\frac{AR}{AR+2} = c_{l_\alpha}\frac{1}{1+\frac{c_{l_\alpha}}{\pi AR}}\\
+    c_{D_i} &= \frac{1}{\pi AR}c_L^2\quad (e = 1)
+\end{align*}
+\end{BOX}
+
+\begin{tabularx}{\columnwidth}{lclclc}
+    $c_{l_\alpha}$ & $\unit{rad^{-1}}$ & lift slope of airfoil
+\end{tabularx}
+
+\begin{BOX}{Other Wings}
+\begin{align*}
+    \alpha_i &= \frac{c_L}{\pi AR}(1+\tau)\\
+    c_{D_i} &= \frac{c_L^2}{\pi AR}(1+\delta)
+\end{align*}
+\end{BOX}
+
+\begin{tabularx}{\columnwidth}{lclclc}
+    $\tau, \delta$ & - & Glauert factors
+\end{tabularx}
+
+\subsection*{Potential Flow Theory}
+
+\begin{BOX}{Vortex Filament}
+\begin{align*}
+    w = \frac{\Gamma}{4\pi a}
+\end{align*}
+\end{BOX}
+
+\begin{tabularx}{\columnwidth}{lclclc}
+    $\Gamma$ & $\unit{m^2.s^{-1}}$ & circulation\\
+    $a$ & $\unit{m}$ & perpendicular distance from vortex
+\end{tabularx}
+
+\begin{BOX}{Lift}
+\begin{align*}
+    L = \int_{-\frac{b}{2}}^{\frac{b}{2}}\rho V\Gamma(y)dy
+\end{align*}
+\end{BOX}
+
+\begin{BOX}{Circulation}
+\begin{align*}
+    \Gamma = \pi Vc\alpha
+\end{align*}
+\end{BOX}
+
+\subsection*{Prandtl Lifting Line Theory}
+
+\begin{BOX}{Angle of Attack}
+\begin{align*}
+    dw(y_0) &= \frac{d\Gamma(y)}{4\pi(y_0-y)}\\
+    \alpha_i(y_0) &\approx \frac{w(y_0)}{V_\infty}\\
+    dL(y_0) &= \frac{1}{2}\rho V^2c(y_0)c_ldy\\
+    dL(y_0) &= \rho V\Gamma(y_0)dy\quad \text{(Kutta-Joukowski)}\\
+    c_l &= c_{l_\alpha}\alpha_e = 2\pi\alpha_e\\
+    \alpha &= \alpha_e + \alpha_i\\
+    \implies\alpha &= \frac{\Gamma(y_0)}{Vc(y_0)\pi}+\frac{1}{4\pi V}\int_{-\frac{b}{2}}^{\frac{b}{2}}\frac{d\Gamma(y)}{y_0-y}
+\end{align*}
+\end{BOX}
+
+\begin{tabularx}{\columnwidth}{lclclc}
+    $w$ & $\unit{m.s^{-1}}$ & vortex induced downwash\\
+    $V_\infty$ & $\unit{m.s^{-1}}$ & free stream velocity\\
+    $\alpha_i$ & $\unit{rad}$ & induced angle of attack\\
+    $\alpha_e$ & $\unit{rad}$ & effective angle of attack\\
+    $\alpha$ & $\unit{rad}$ & geometric angle of attack
+\end{tabularx}
+
+\begin{BOX}{Area}
+\begin{align*}
+    F^* = \frac{1}{4}\pi b^2
+\end{align*}
+\end{BOX}
+
+\begin{tabularx}{\columnwidth}{lclclc}
+    $F^*$ & $\unit{m^2}$ & area of air deflected by wing
+\end{tabularx}
+
+\subsection*{Aircraft}
+
+\begin{BOX}{Drag Polar}
+\begin{align*}
+    c_D &= c_{D_{\text{min}}}+k(c_L-c_{L_{\text{min}}})^2\quad
+    \text{(cambered)}\\
+    c_{D_{\text{min}}} &= c_D(c_L=0)
+\end{align*}
+\end{BOX}
+
+\begin{BOX}{Stalling}
+\begin{align*}
+    c_{L_{\text{max}}} &= \frac{2mg}{\rho V_{\text{stall}}^2S_{\text{ref}}}\\
+    V_{\text{stall}} &= \sqrt{\frac{2mg}{\rho S_{\text{ref}}c_{L_{\text{max}}}}}
+\end{align*}
+\end{BOX}
+
+\begin{BOX}{Equivalent Skin Friction Method}
+\begin{align*}
+    c_{D_0} &= \frac{c_{f_e}S_{\text{wet}}}{S_{\text{ref}}}
+\end{align*}
+\end{BOX}
+
+\begin{tabularx}{\columnwidth}{lclclc}
+    $c_{f_e}$ & - & ?\\
+    $S_{\text{ref}}$ & $\unit{m^2}$ & reference area
+\end{tabularx}
+
+\begin{BOX}{Component Drag Build-Up Method}
+\begin{align*}
+    c_{D_0} &= \sum\frac{Q\cdot FF\cdot c_f\cdot S_{\text{wet}}}{S_{\text{ref}}}+\Delta c_{D_0}
+\end{align*}
+\end{BOX}
+
+\begin{tabularx}{\columnwidth}{lclclc}
+    $Q$ & - & interference factor b/w comp.\\
+    $FF$ & - & form factor\\
+    $c_f\cdot S_{\text{wet}}$ & $\unit{m^2}$ & equiv. skin friction of flat plate
+\end{tabularx}
+
+\begin{BOX}{Drag Bucket}
+\begin{align*}
+    L &= mg\\
+    D &= C_1V^2+C_2\frac{1}{V^2}\\
+    C_1 &= \frac{1}{2}\rho S_{\text{ref}}c_{D_0}\\
+    C_2 &= \frac{k(mg)^2}{\frac{1}{2}\rho S_{\text{ref}}}\\
+    V_{\text{opt}} &= \sqrt{\frac{k}{c_{D_0}}}\frac{mg}{\frac{1}{2}\rho S_{\text{ref}}}\\
+    D_{\text{min}} &= 2mg\sqrt{kc_{D_0}}
+\end{align*}
+\end{BOX}
+
+\begin{tabularx}{\columnwidth}{lclclc}
+    $V_{\text{opt}}$ & $\unit{m.s^{-1}}$ & speed for minimum drag\\
+    $D_{\text{min}}$ & $\unit{N}$ & mininum drag
+\end{tabularx}

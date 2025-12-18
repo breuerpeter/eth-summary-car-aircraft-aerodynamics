@@ -1,0 +1,114 @@
+\section{Cars}
+
+\subsection*{Aerodynamic Forces}
+
+\begin{BOX}{Lift}
+\begin{align*}
+    F_L &= c_L\frac{1}{2}\rho V_\infty^2A\\
+    V_\infty &= V
+\end{align*}
+\end{BOX}
+
+\begin{tabularx}{\columnwidth}{lclclc}
+    $F_L$ & $\unit{N}$ & lift force\\
+    $c_L$ & - & lift coefficient\\
+    $\rho$ & $\unit{kg.m^{-3}}$ & density of fluid\\
+    $V_\infty$ & $\unit{m.s^{-1}}$ & speed of fluid (wind speed)\\
+    $V$ & $\unit{m.s^{-1}}$ & speed of vehicle\\
+    $A$ & $\unit{m^2}$ & (frontal) reference area
+\end{tabularx}
+
+\begin{BOX}{Drag}
+\begin{align*}
+    F_D = c_D\frac{1}{2}\rho V^2A
+\end{align*}
+\end{BOX}
+
+\begin{tabularx}{\columnwidth}{lclclc}
+    $F_D$ & $\unit{N}$ & drag force\\
+    $c_D$ & - & drag coefficient
+\end{tabularx}
+
+\begin{BOX}{Moment}
+\begin{align*}
+    M_i = c_{M_i}\frac{\rho}{2}V^2Al_\mu\\
+\end{align*}
+\end{BOX}
+
+\begin{tabularx}{\columnwidth}{lclclc}
+    $M_i$ & $\unit{N.m}$ & moment\\
+    $c_{M_i}$ & - & moment coefficient\\
+    $l_\mu$ & - & TODO
+\end{tabularx}
+
+\begin{BOX}{Pressure}
+\begin{align*}
+    c_p &= \frac{p-p_{\text{ref}}}{\frac{\rho}{2}V^2}\\
+    p_{\text{ref}} &= p_0\quad \text{(usually)}
+\end{align*}
+\end{BOX}
+
+\begin{tabularx}{\columnwidth}{lclclc}
+    $c_p$ & - & pressure coefficient\\
+    $p_{\text{ref}}$ & $\unit{Pa}$ & reference pressure\\
+    $p_0$ & $\unit{Pa}$ & atmospheric pressure
+\end{tabularx}
+
+\subsection*{Performance Measures}
+
+\begin{BOX}{Fuel Consumption}
+\begin{align*}
+    B &= SFC\left(\frac{10^5}{\rho_{\text{fuel}}V^*}\right)P_m\\
+    P_{\text{m}} &= \frac{P_{\text{a}}+P_{\text{r}}+\Delta P_{\text{m}}}{\eta_{\text{m}}}\\
+    P_{\text{a}} &= c_D\frac{1}{2}\rho_{\text{air}}V^3A = F_DV\\
+    P_{\text{r}} &= \mu_r mgV
+\end{align*}
+\end{BOX}
+
+\begin{tabularx}{\columnwidth}{lclclc}
+    $B$ & $\unit{L.(100.km)^{-1}}$ & fuel consumption\\
+    $P_a$ & $\unit{kW}$ & aerodyn. power\\
+    $P_r$ & $\unit{kW}$ & rolling res. power\\
+    $\mu_r$ & - & rolling friction coefficient\\
+    $\Delta P_m$ & $\unit{kW}$ & mech. perf. and losses\\
+    $SFC$ & $\unit{kg.(kW.h)^{-1}}$ & specific fuel consumption\\
+    $V^*$ & $\unit{km.h^{-1}}$ & speed\\
+    $V$ & $\unit{m.s^{-1}}$ & speed
+\end{tabularx}
+
+\begin{BOX}{Acceleration}
+\begin{align*}
+    ma_x &= F_t-D_r-F_D-mg\sin\Theta,\quad F_t=\frac{P_t}{V}\\
+    D_r &= \mu_r(mg-F_L)\\
+    \mu_r &= \mu_{r_{\text{basis}}}\left(\frac{\mu(V)}{\mu(V=0)}\right)\\
+    F_t &= \mu_t(m_ig\cos\Theta-c_{L_i}\frac{1}{2}\rho V^2A)\\
+    m_ig &= \frac{1}{2}mg\quad \text{(if weight on drive axle)}\\
+    \frac{dv}{dt} &= \frac{\mu_{t_{\text{max}}}m_ig}{m}\quad \mu_t \not\leq\mu_{t_{\text{max}}}
+\end{align*}
+\end{BOX}
+
+\begin{tabularx}{\columnwidth}{lclclc}
+    $a_x$ & $\unit{m.s^{-2}}$ & acceleration\\
+    $F_t$ & $\unit{N}$ & tangential/traction force\\
+    $D_r$ & $\unit{N}$ & rolling resistance\\
+    $\Theta$ & - & inclination angle\\
+    $P_t$ & $\unit{W}$ & traction power\\
+    $\mu_t$ & - & traction (friction) coefficient\\
+    $m_ig$ & $\unit{N}$ & weight on front/rear axle\\
+    $c_{L_i}$ & - & lift coefficient (front/rear axle)
+\end{tabularx}
+
+\begin{BOX}{Cornering}
+\begin{align*}
+    F_{\text{lat}} = \mu_{\text{lat}}(mg-F_L)\\
+    V_{\text{max}} = \sqrt{\mu_{\text{lat,max}}Rg\left(1-\frac{F_L}{mg}\right)}
+\end{align*}
+\end{BOX}
+
+\begin{tabularx}{\columnwidth}{lclclc}
+    $F_{\text{lat}}$ & $\unit{N}$ & lateral force per wheel\\
+    $\mu_{\text{lat(max)}}$ & - & (static) lateral force coefficient\\
+    $V_{\text{max}}$ & $\unit{m.s^{-1}}$ & max. cornering speed\\
+    $R$ & $\unit{m}$ & corner radius
+\end{tabularx}
+
